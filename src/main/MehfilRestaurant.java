@@ -39,8 +39,6 @@ public class MehfilRestaurant extends Restaurant {
     
     @Override
     public void menu() {
-        //MenuPrinter.printMehfilLogo();
-        //MenuPrinter.printMenuBox("MEHFIL MENU");
     	System.out.println("Welcome To Mehfil Restaurant");
         System.out.println("Press \n1 for STARTERS\n2 for BIRYANI\n3 for NOODLES\n4 for SEA FOOD\n5 for BEVERAGES");
 
