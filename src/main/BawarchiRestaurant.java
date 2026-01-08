@@ -56,8 +56,6 @@ public class BawarchiRestaurant extends Restaurant {
     private double PP(int q) { return q * 25; }      // Pepsi
     @Override
     public void menu() {
-//        MenuPrinter.printBawarchiLogo();
-//        MenuPrinter.printMenuBox("BAWARCHI MENU");
     	System.out.println("Welcome To Bawarchi Restaurant");
         System.out.println("Press \n1 for STARTERS\n2 for BIRYANI\n3 for NOODLES\n4 for SEA FOOD\n5 for BEVERAGES");
         System.out.println("Press \n1 for Chinese Veg Cuisine\n2 for Rice & Noodles\n3 for Hyderabad Biryani\n4 for Roti & Naan\n5 for Chicken Curries\n6 for Mutton Curries\n7 for Dessert\n8 for Beverages");
