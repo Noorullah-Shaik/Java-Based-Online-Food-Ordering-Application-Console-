@@ -42,8 +42,6 @@ public class ParadiseRestaurant extends Restaurant {
     
     @Override
     public void menu() {
-//        MenuPrinter.printParadiseLogo();
-//        MenuPrinter.printMenuBox("PARADISE MENU");
     	System.out.println("Welcome To Paradise Restaurant");
         System.out.println("Press \n1 for BIRYANIS\n2 for STARTERS\n3 for KEBABS\n4 for DESSERTS\n5 for BEVERAGES");
 
